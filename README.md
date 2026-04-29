@@ -25,11 +25,9 @@ Resume → Text Extraction → Skill Matching → Role Mapping → Job Fetching 
 - 11+ job roles supported
 - 30+ trusted domains analyzed
 - 20+ scam detection patterns
-- No backend (fully client-side)
 
 ## 🔮 Future Improvements
-- Add backend (Node.js + MongoDB)
 - Improve skill extraction using NLP
 - Integrate more job APIs
-- Add AI chatbot for career guidance
-
+- Support multiple resume templates
+- Develop advanced AI career chatbot
